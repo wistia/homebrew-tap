@@ -1,6 +1,6 @@
 cask "wistia" do
-  version "2026.4.2"
-  sha256 "27391d147a87a9013e73ac724b5b2f9eba9a0694e2040e08936732b287da360b"
+  version "2026.4.3"
+  sha256 "de2994f9afdc8927f77313aac66906431291ef50b61cb5bbbf0473ce5eac14f3"
 
   url "https://wistia-glass-updates.s3.amazonaws.com/Glass-#{version}.dmg"
   name "Wistia"
